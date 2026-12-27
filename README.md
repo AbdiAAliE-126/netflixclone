@@ -1,16 +1,31 @@
-# React + Vite
+# AbduStream
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal movie and TV show discovery app built with React, Vite, and the TMDB API.
 
-Currently, two official plugins are available:
+## Features
+- Featured hero banner with TMDB backdrop and fallback artwork
+- Horizontal movie and series rows powered by Swiper (Trending Now, Featured Series, Action, Top Rated, Comedy, Horror, Romance, Documentaries)
+- Responsive header with search toggle and quick navigation menu
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Setup
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Create a `.env` file in the project root:
+   ```env
+   VITE_TMDB_API_KEY=your_tmdb_api_key
+   ```
+3. Run locally:
+   ```bash
+   npm run dev
+   ```
 
-## React Compiler
+## Production Build (YegaraHost / cPanel)
+```bash
+npm run build
+```
+Upload the contents of `dist/` (including `.htaccess`) to your domain or subdomain document root. Set directory permissions to `0755` and file permissions to `0644`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Attribution
+This product uses the [TMDB API](https://www.themoviedb.org/) but is not endorsed or certified by TMDB.
