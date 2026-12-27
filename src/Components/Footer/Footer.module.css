@@ -1,0 +1,136 @@
+
+.footer {
+  width: 100%;
+  background-color: #141414;
+  color: #808080;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer * {
+  box-sizing: border-box;
+}
+
+.container {
+  width: calc(100% - 48px);
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 64px 0 12px;
+}
+
+.brandRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.brandName {
+  color: #f8fafc;
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.brandAccent {
+  color: #38bdf8;
+}
+
+.demoTag {
+  font-size: 11px;
+  font-weight: 600;
+  color: #bae6fd;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  background-color: rgba(14, 165, 233, 0.12);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+/* Four-column footer layout */
+
+.links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 24px;
+}
+
+.linkColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footerLink {
+  color: #808080;
+  font-size: 13px;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footerLink:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Copyright text */
+
+.copyright {
+  margin: 28px 0 6px;
+  color: #9ca3af;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.disclaimer {
+  margin: 0;
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.inlineLink {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.inlineLink:hover {
+  text-decoration: underline;
+}
+
+/* Tablets and smaller screens */
+
+@media (max-width: 768px) {
+  .container {
+    padding-top: 48px;
+  }
+
+  .links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 24px;
+  }
+}
+
+/* Small mobile screens */
+
+@media (max-width: 400px) {
+  .container {
+    width: calc(100% - 32px);
+    padding-top: 36px;
+  }
+
+  .links {
+    column-gap: 16px;
+    row-gap: 22px;
+  }
+
+  .footerLink {
+    font-size: 12px;
+  }
+
+  .copyright {
+    margin-top: 24px;
+  }
+}
